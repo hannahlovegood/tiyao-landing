@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#26200f"/><stop offset="1" stop-color="#000"/>
+  </linearGradient></defs>
+  <rect width="600" height="400" fill="url(#g)"/>
+  <text x="300" y="235" text-anchor="middle" font-family="Songti SC, Noto Serif SC, serif" font-size="150" fill="#c9a962">提要</text>
+  <rect x="440" y="290" width="70" height="70" fill="#a33" rx="6"/>
+  <text x="475" y="340" text-anchor="middle" font-family="Songti SC, serif" font-size="40" fill="#f2e6cf">刊</text>
+</svg>

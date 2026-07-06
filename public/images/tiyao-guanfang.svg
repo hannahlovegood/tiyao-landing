@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#211b12"/><stop offset="1" stop-color="#0d0b08"/>
+  </linearGradient></defs>
+  <rect width="600" height="400" fill="url(#g)"/>
+  <rect x="14" y="14" width="572" height="372" fill="none" stroke="#c9a962" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="300" y="215" text-anchor="middle" font-family="Songti SC, Noto Serif SC, serif" font-size="120" fill="#c9a962" fill-opacity="0.92">官方</text>
+  <text x="300" y="330" text-anchor="middle" font-family="Songti SC, Noto Serif SC, serif" font-size="26" letter-spacing="14" fill="#8d867b">提 要 日 报</text>
+</svg>
